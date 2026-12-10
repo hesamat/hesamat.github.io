@@ -258,8 +258,7 @@ h1 {
 }
 
 h1 em,
-.lede em,
-.roots-lede em {
+.lede em {
   font-style: italic;
   color: var(--accent-ink);
 }
@@ -633,95 +632,6 @@ figcaption {
   margin: 1.35rem 0 0;
 }
 
-.teaching-history {
-  padding: 1.5rem 0 1.75rem;
-  border-top: 1px solid var(--hairline);
-  border-bottom: 1px solid var(--hairline);
-}
-
-.history-heading {
-  margin: 0 0 1.2rem;
-  font-family: var(--sans);
-  font-size: 0.82rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.past-courses {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.2rem 2rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.past-courses li {
-  margin: 0;
-}
-
-.past-courses span,
-.past-courses small {
-  display: block;
-}
-
-.past-courses span {
-  margin-bottom: 0.25rem;
-  font-family: var(--sans);
-  font-size: 0.8rem;
-  font-weight: 650;
-}
-
-.past-courses small {
-  font-size: 0.92rem;
-  line-height: 1.5;
-}
-
-.teaching-roots {
-  margin-top: 3rem;
-}
-
-.teaching-roots > p {
-  font-size: 1.3rem;
-  line-height: 1.6;
-}
-
-.teaching-path {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
-  margin-top: 1.8rem;
-}
-
-.teaching-stop {
-  padding-left: 1.1rem;
-  border-left: 2px solid var(--hairline);
-}
-
-.teaching-stop .history-meta {
-  margin: 0 0 0.45rem;
-  color: var(--accent-ink);
-  font-family: var(--sans);
-  font-size: 0.7rem;
-  font-weight: 650;
-  letter-spacing: 0.06em;
-  line-height: 1.45;
-  text-transform: uppercase;
-}
-
-.teaching-stop h4 {
-  margin: 0 0 0.6rem;
-  font-size: 1.05rem;
-  line-height: 1.3;
-}
-
-.teaching-stop > p:not(.history-meta) {
-  margin: 0;
-  font-size: 0.94rem;
-  line-height: 1.55;
-}
-
 @media (max-width: 760px) {
   .project-grid,
   .semester-grid {
@@ -735,10 +645,6 @@ figcaption {
   .research-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .teaching-path {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 520px) {
@@ -749,10 +655,6 @@ figcaption {
   .research-card {
     padding-bottom: 1.4rem;
     border-bottom: 1px solid var(--hairline);
-  }
-
-  .past-courses {
-    grid-template-columns: 1fr;
   }
 }
 
@@ -1130,7 +1032,6 @@ h1 { font-weight: 450; font-size: clamp(3rem, 6vw, 4.8rem); }
 .home-perspective p { line-height: 1.8; }
 .personal-note { font-family: var(--serif); font-size: 1.2rem; }
 .lede { font-family: var(--serif); font-size: 1.65rem; line-height: 1.5; }
-.roots-lede { font-family: var(--serif); font-size: 1.45rem; line-height: 1.55; margin-bottom: 2.2rem; }
 .kicker::after { display: none; }
 .kicker { font-size: .75rem; line-height: 1.6; letter-spacing: .12em; }
 .project-card { background: transparent; border: 0; border-top: 2px solid var(--accent); padding: 1.5rem 0; }
